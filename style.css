@@ -1,0 +1,205 @@
+html {
+  scroll-behavior: smooth;
+}
+body {
+    font-family: Arial, sans-serif;
+    background-color: #1a1d24;
+    margin: 0;
+    padding: 0;
+}
+
+.profil-header {
+    color: white;
+    padding: 20px;
+    align-items: center;
+    justify-content: space-between;
+    display: flex;
+}
+
+.name {
+    margin: 0;
+}
+
+.content {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+    margin: 0px;
+    padding: 0;
+}
+
+.content li {
+    display: inline;
+}
+
+.content li a {
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+}
+
+.content li a:hover {
+    color: #00e87a;;
+}
+
+.profil-section {
+    padding: 20px;
+    margin: 20px;
+    border-radius: 8px;
+    align-items: center;
+    justify-content: space-between;
+    display: flex;
+    background-color: #23272f;
+}
+
+.profil-about {
+    font-family: 'Space Mono', monospace;
+    font-size: 20px;
+    font-weight: 100;
+    color: #ffffff;
+    line-height: 1.15;
+    margin-bottom: 20px;
+}
+
+.p-about {
+    font-family: 'DM Sans', sans-serif;
+    font-size: 14px;
+    color: #9ca3af;
+}
+
+.image-container {
+    width: 280px;
+    height: 280px;
+    border-radius: 50%;
+    overflow: hidden;
+    flex-shrink: 0;
+}
+
+.image-container img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: bottom;
+}
+
+.profil-skills {
+    background: #23272f;
+    padding: 60px 80px;
+    border-radius: 8px;
+    margin: 20px;
+}
+
+.profil-skills h2 {
+    font-family: 'Space Mono', monospace;
+    font-size: 32px;
+    font-weight: 700;
+    color: #fff;
+    margin: 0 0 40px;
+
+}
+
+.skills-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+}
+
+.skills-list li {
+    background: #1a1d24;
+    border: 1px solid #2e3440;
+    border-radius: 6px;
+    padding: 14px 22px;
+    font-family: 'Space Mono', monospace;
+    font-size: 13px;
+    color: #e5e7eb;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.skills-list li:hover {
+    border-color: #00e87a;
+    color: #00e87a;
+}
+.profil-hobbies {
+    background: #23272f;
+    padding: 60px 80px;
+    border-radius: 8px;
+    margin: 20px;
+}
+.profil-hobbies h2 {
+    font-family: 'Space Mono', monospace;
+    font-size: 32px;
+    font-weight: 700;
+    color: #fff;
+    margin: 0 0 40px;
+
+}
+.hobbies-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+}
+.hobbies-list li {
+    background: #1a1d24;
+    border: 1px solid #2e3440;
+    border-radius: 6px;
+    padding: 14px 22px;
+    font-family: 'Space Mono', monospace;
+    font-size: 13px;
+    color: #e5e7eb;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.hobbies-list li:hover {
+    border-color: #00e87a;
+    color: #00e87a;
+}
+.profil-account {
+    background: #23272f;
+    padding: 60px 80px;
+    border-radius: 8px;
+    margin: 20px;
+}
+.profil-account h2 {
+    font-family: 'Space Mono', monospace;
+    font-size: 32px;
+    font-weight: 700;
+    color: #fff;
+    margin: 0 0 40px;
+
+}
+.Links-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+}
+.Links-list li {
+    background: #1a1d24;
+    border: 1px solid #2e3440;
+    border-radius: 6px;
+    padding: 14px 22px;
+    font-family: 'Space Mono', monospace;
+    font-size: 13px;
+    color: #e5e7eb;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.Links-list li a {
+    color: #e5e7eb;
+    text-decoration: none;
+}
+.Links-list li a:hover {
+    color: #00e87a;
+}
